@@ -1,0 +1,17 @@
+{
+ "name": "agt4_code_as_policies",
+ "group": "P4_AGENT",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "above random feasible skills + 0.2, repeated replies equal",
+ "metric": "task success rate",
+ "value": 0.6167,
+ "chance": 0.0725,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.041,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 12:03",
+ "notes": "Code as Policies (Liang et al. 2023): the model writes a Python program over the skill interface; checked against a list of allowed syntax before it runs; Qwen/Qwen2.5-7B-Instruct; 60 tasks, success for put / stack / tower / sort [0.53, 0.67, 0.4, 0.87]; at most 14 steps per robot; peak VRAM 14.3 GiB; seed 777"
+}
